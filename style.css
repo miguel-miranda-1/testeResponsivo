@@ -1,0 +1,28 @@
+/* GALERIA */
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* CARD */
+.card {
+    width: 30%;
+    overflow: hidden;
+}
+
+.foto {
+    width: 70%;
+    height: auto;
+}
+
+p {
+    padding: 10px;
+}
+
+/* RESPONSIVO */
+@media (max-width:600px) {
+    .card {
+        width: 100%;
+    }
+}
